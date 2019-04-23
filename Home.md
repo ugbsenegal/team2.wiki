@@ -1,4 +1,5 @@
-  PRESENTATION ET MOTIVATION
+  PRESENTATION ET MOTIVATION:
+
 Salut,c'est le team2 .
 le team2 est compose de Sala Ba Mbaye,Ababacar Dioukhane,Mouhamed Gueye et Mamadou Moustapha Sylla.
 Notre application est intitulee "monde des animaux".
