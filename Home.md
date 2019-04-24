@@ -10,4 +10,3 @@ pour apporter des solutions a ce probleme le team2 a mis en place cet applicatio
 Merci...
 
 ![](![fb0292f6-b7d4-4efc-9d37-d9ad96753214](https://user-images.githubusercontent.com/48720720/56699491-2ffa7d80-66e5-11e9-808d-df9b9adbb201.JPG))
-papier crayon
