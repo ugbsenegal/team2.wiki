@@ -9,4 +9,5 @@ En effet nous avons constate que beaucoup de personnes ignorent l'existance de c
 pour apporter des solutions a ce probleme le team2 a mis en place cet application. 
 Merci...
 
-![](https://www.google.com/search?q=github&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjdmqmf3OvhAhXCsKQKHd2rCcQQ_AUIDigB&biw=1016&bih=710#)
+
+![l'equipe](https://user-images.githubusercontent.com/48720720/57053823-019a1680-6c80-11e9-85f2-007cd3fdd37f.jp)
