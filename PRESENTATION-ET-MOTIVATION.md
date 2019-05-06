@@ -1,12 +1,13 @@
 
 membres:
-  Mamadou Moustapha Sylla
 
-  Sala Ba Mbaye
+  - Mamadou Moustapha Sylla
 
-  Ababacar Dioukhane
+  - Sala Ba Mbaye
 
-  Mouhamed Gueye 
+  - Ababacar Dioukhane
+
+  - Mouhamed Gueye 
 
 
    
