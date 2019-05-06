@@ -1,9 +1,13 @@
 
 membres:
   Mamadou Moustapha Sylla
-  Sala Ba Mbaye,
+
+  Sala Ba Mbaye
+
   Ababacar Dioukhane
+
   Mouhamed Gueye 
+
 
    
 Notre application est intitulee "monde des animaux".
